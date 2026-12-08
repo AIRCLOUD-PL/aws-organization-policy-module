@@ -25,7 +25,7 @@ Pin the module to a release tag:
 
 ```hcl
 module "organization_policies" {
-  source = "git::https://github.com/AIRCLOUD-PL/aws-organization-policy-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/aws-organization-policy-module.git?ref=v2.0.0"
 
   policies = {
     deny-outside-allowed-regions = {
@@ -83,13 +83,13 @@ This module is licensed under the MIT License. See [LICENSE](LICENSE) for detail
 | Name | Version |
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 5.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 6.0 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_aws"></a> [aws](#provider\_aws) | 5.100.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | 6.75.0 |
 
 ## Modules
 
